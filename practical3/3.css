@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif, Arial;
+    background-color: white;
+}
+
+/* ჰედერი */
+header {
+    background-color: #F55A5A;
+    color: white;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.logo {
+    width: 24px;
+}
+
+/* კონტეინერი */
+.container {
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ბარათის სტილი */
+.travel-card {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.main-img {
+    width: 125px;
+    height: 168px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.location-row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.country {
+    font-size: 10px;
+    letter-spacing: 0.17em;
+    font-weight: 400;
+}
+
+.maps-link {
+    font-size: 10px;
+    color: #918E9B;
+}
+
+h1 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.dates {
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.description {
+    font-size: 10px;
+    line-height: 150%;
+    color: #2B283A;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #F5F5F5;
+    margin: 20px 0;
+}

@@ -1,0 +1,60 @@
+/* მთლიანი ფონი */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #d3d3d3; /* ნაცრისფერი გარე ფონი */
+    font-family: Arial, sans-serif;
+}
+
+/* თეთრი ცენტრალური ბლოკი */
+.outer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 50px;
+}
+
+.inner-content {
+    background-color: white;
+    padding: 60px;
+    max-width: 900px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* სექციების სტილი */
+.section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* სურათების ზომა */
+.image-box img {
+    width: 320px;
+    height: auto;
+    display: block;
+}
+
+/* ტექსტის სტილი */
+.text-box h2 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+.text-box p {
+    color: #333;
+    line-height: 1.4;
+}
+
+/* მობილური ვერსიისთვის (ოპციონალური) */
+@media (max-width: 768px) {
+    .section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .flex-right {
+        flex-direction: column-reverse;
+    }
+}
