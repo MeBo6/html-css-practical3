@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games.ge - Responsive Layout</title>
+    <style>
+        /* ზოგადი სტილები და ფონის ფერი (ლურჯი/მწვანე) */
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #12637a; /* გარე ფონი */
+            display: flex;
+            justify-content: center;
+        }
+
+        /* მთავარი კონტეინერი, რომელიც ცენტრშია და თეთრი ფონისაა */
+        .page-wrapper {
+            width: 100%;
+            max-width: 1000px;
+            background-color: #ffffff;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+
+        /* ==============================
+           1. ზედა მენიუ (Top Menu)
+        ============================== */
+        .top-menu {
+            background-color: #55b659; /* მწვანე ფონი */
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+        .top-menu .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .top-menu .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 14px;
+        }
+
+        /* მთავარი ბანერი (სურათი) */
+        .main-banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* ==============================
+           შუა სექცია (3 სვეტი: მარცხენა, შუა, მარჯვენა)
+        ============================== */
+        .content-area {
+            display: flex;
+            background-color: #f0f0f0; /* ღია ნაცრისფერი ფონი შუა ნაწილისთვის */
+        }
+
+        /* ==============================
+           2. მარცხენა მენიუ (Left Menu)
+        ============================== */
+        .left-menu {
+            width: 200px;
+            background-color: #1a5c73;
+            color: white;
+            display: flex;
+            flex-direction: column;
+        }
+        .left-menu .menu-header {
+            background-color: #52a156;
+            padding: 10px;
+            font-weight: bold;
+        }
+        .left-menu a {
+            padding: 10px;
+            color: white;
+            text-decoration: none;
+            border-bottom: 1px solid #14495c;
+        }
+        .left-menu a:hover {
+            background-color: #14495c;
+        }
+
+        /* მთავარი კონტენტი (სიახლეები/თამაშები) */
+        .main-content {
+            flex: 1; /* იკავებს დარჩენილ თავისუფალ ადგილს */
+            padding: 15px;
+            background-color: #ffffff;
+        }
+        
+        .game-post {
+            display: flex;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        .game-post img {
+            width: 150px;
+            height: 200px;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+        .game-details h3 {
+            margin-top: 0;
+            color: #555;
+            font-size: 16px;
+        }
+        .game-details p {
+            font-size: 12px;
+            color: #666;
+            line-height: 1.4;
+        }
+        .post-buttons {
+            margin-top: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .btn {
+            padding: 5px 10px;
+            color: white;
+            border-radius: 15px;
+            font-size: 12px;
+            text-decoration: none;
+        }
+        .btn-teal { background-color: #0b938f; }
+        .btn-green { background-color: #55b659; }
+
+        /* ==============================
+           3. მარჯვენა მენიუ (Right Menu)
+        ============================== */
+        .right-menu {
+            width: 200px;
+            background-color: #000000;
+            color: white;
+            display: flex;
+            flex-direction: column;
+        }
+        .right-menu .menu-header {
+            background-color: #000000;
+            padding: 10px;
+            font-weight: bold;
+            border-bottom: 2px solid white;
+        }
+        .right-menu a {
+            padding: 10px;
+            color: white;
+            text-decoration: none;
+            border-bottom: 1px solid #333;
+        }
+        .right-menu a:hover, .right-menu a.active {
+            background-color: #555; /* აქტიური მენიუს ფერი */
+        }
+
+        /* ==============================
+           4. ქვედა მენიუ (Bottom Menu / Footer)
+        ============================== */
+        .bottom-menu {
+            background-color: #55b659;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            font-size: 12px;
+        }
+        .bottom-menu .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        /* ==============================
+           რესპონსიული დიზაინი (მობილურებისთვის)
+        ============================== */
+        @media (max-width: 800px) {
+            .content-area {
+                flex-direction: column; /* სვეტები განთავსდება ერთმანეთის ქვეშ */
+            }
+            .left-menu, .right-menu {
+                width: 100%; /* მენიუები დაიკავებს სრულ სიგანეს */
+            }
+            .game-post {
+                flex-direction: column; /* სურათი და ტექსტი ერთმანეთის ქვეშ */
+                align-items: center;
+                text-align: center;
+            }
+            .game-post img {
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+            .bottom-menu {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        
+        <div class="top-menu">
+            <div class="logo">
+                🎲 GAMES.GE<br>
+                <span style="font-size: 10px; font-weight: normal;">ყველა თამაში ერთ საიტზე</span>
+            </div>
+            <div class="nav-links">
+                <a href="#">Registration</a>
+                <a href="#">Sign In</a>
+            </div>
+        </div>
+
+        <div class="main-banner">
+            <img src="https://via.placeholder.com/1000x300/e0e0e0/666666?text=Main+Banner+Image" alt="Banner">
+        </div>
+
+        <div class="content-area">
+            
+            <div class="left-menu">
+                <div class="menu-header">Navigation</div>
+                <a href="#">Action</a>
+                <a href="#">Racings</a>
+                <a href="#">3rd Person</a>
+                <a href="#">Rpg</a>
+                <a href="#">Xbox</a>
+                <a href="#">Psp</a>
+            </div>
+
+            <div class="main-content">
+                <div class="game-post">
+                    <img src="https://via.placeholder.com/150x200/cccccc/333333?text=Game+Cover" alt="Game">
+                    <div class="game-details">
+                        <h3>Metro: Last Light (Deep Silver) [RUS/2013]</h3>
+                        <p><strong>თამაშის აღწერა:</strong><br>
+                        Metro: Last Light - პირველი პირის შუტერის ჟანრის თამაში, რომელიც პირდაპირი გაგრძელებაა თამაშისა Metro 2033. მუტანტები თავს ესხმიან...</p>
+                        <div class="post-buttons">
+                            <div>
+                                <a href="#" class="btn btn-teal">Comments: 5</a>
+                                <a href="#" class="btn btn-teal">Views: 6</a>
+                            </div>
+                            <a href="#" class="btn btn-green">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-post">
+                    <img src="https://via.placeholder.com/150x200/cccccc/333333?text=Game+Cover" alt="Game">
+                    <div class="game-details">
+                        <h3>Metro: Last Light (Deep Silver) [RUS/2013]</h3>
+                        <p><strong>თამაშის აღწერა:</strong><br>
+                        Metro: Last Light - პირველი პირის შუტერის ჟანრის თამაში, რომელიც პირდაპირი გაგრძელებაა თამაშისა Metro 2033. მუტანტები თავს ესხმიან...</p>
+                        <div class="post-buttons">
+                            <div>
+                                <a href="#" class="btn btn-teal">Comments: 5</a>
+                                <a href="#" class="btn btn-teal">Views: 6</a>
+                            </div>
+                            <a href="#" class="btn btn-green">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-menu">
+                <div class="menu-header">Top Games</div>
+                <a href="#">Action</a>
+                <a href="#">Racings</a>
+                <a href="#" class="active">3rd Person</a>
+                <a href="#">Rpg</a>
+                <a href="#">Xbox</a>
+                <a href="#">Psp</a>
+            </div>
+
+        </div>
+
+        <div class="bottom-menu">
+            <div>
+                Copyright © All rights reserved!<br>
+                2013 By Neon
+            </div>
+            <div class="nav-links">
+                <a href="#">Action</a>
+                <a href="#">Racings</a>
+                <a href="#">3rd Person</a>
+                <a href="#">Rpg</a>
+                <a href="#">Xbox</a>
+                <a href="#">Psp</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

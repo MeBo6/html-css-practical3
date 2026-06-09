@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 10</title>
+    <style>
+        body {
+            background-color: #ffffff;
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .box {
+            border-radius: 10px;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            box-shadow: 0 4px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            background-color: #2d8dfa; 
+            padding: 30px;
+        }
+
+        .middle-section {
+            display: flex;
+            gap: 20px;
+        }
+
+        main {
+            background-color: #3eb56b;
+            flex: 3;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .items-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px; 
+        }
+
+        .item {
+            background-color: #2e8b53; 
+            padding: 30px 10px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 18px;
+            box-shadow: 0 4px 0 #1f6b3e; 
+        }
+
+        aside {
+            background-color: #fd5d47; 
+            flex: 1; 
+            padding: 30px;
+            text-align: center;
+        }
+
+        footer {
+            background-color: #3b66df;
+            padding: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .middle-section {
+                flex-direction: column;
+            }
+            .items-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="box">header</header>
+
+        <div class="middle-section">
+            <main class="box">
+                <div>main</div>
+                <div class="items-grid">
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                </div>
+            </main>
+
+            <aside class="box">sidebar</aside>
+        </div>
+
+        <footer class="box">footer</footer>
+    </div>
+
+</body>
+</html>

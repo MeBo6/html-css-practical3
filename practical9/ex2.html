@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>სავარჯიშო 2</title>
+    <style>
+        body {
+            padding: 40px;
+            background: #eaeaea;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 80px;
+            gap: 10px;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        
+        .container div {
+            border-radius: 10px;
+        }
+
+        .purple-big {
+            background-color: #8e44ad;
+            grid-column: 1 / 3;
+            grid-row: 1 / 3;
+        }
+        
+        .green-tall {
+            background-color: #27ae60;
+            grid-column: 3 / 4;
+            grid-row: 1 / 5;
+        }
+        
+        .blue-small {
+            background-color: #5dade2;
+        }
+        
+        .red-tall {
+            background-color: #e74c3c;
+            grid-column: 4 / 5;
+            grid-row: 2 / 5;
+        }
+        
+        .green-med {
+            background-color: #27ae60;
+            grid-column: 1 / 2;
+            grid-row: 3 / 5;
+        }
+        
+        .red-small {
+            background-color: #e74c3c;
+        }
+        
+        .green-wide {
+            background-color: #27ae60;
+            grid-column: 1 / 3;
+            grid-row: 5 / 6;
+        }
+        
+        .purple-wide {
+            background-color: #8e44ad;
+            grid-column: 3 / 5;
+            grid-row: 5 / 6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="purple-big"></div>
+        <div class="green-tall"></div>
+        <div class="blue-small"></div> 
+        <div class="red-tall"></div>
+        <div class="green-med"></div>
+        <div class="blue-small"></div> 
+        <div class="red-small"></div>
+        <div class="green-wide"></div>
+        <div class="purple-wide"></div>
+    </div>
+</body>
+</html>

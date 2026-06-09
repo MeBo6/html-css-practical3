@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>სავარჯიშო 6</title>
+    <style>
+        body {
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .box {
+            border: 2px dashed #aaa;
+            background-color: #fafafa;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            font-size: 13px;
+            border-radius: 6px;
+        }
+
+        .half { width: 50%; }
+        .third { width: 33.33%; }
+        .quarter { width: 25%; }
+        .sixth { width: 16.66%; }
+        .two-thirds { width: 66.66%; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="box third">ONE THIRD</div>
+            <div class="box third">ONE THIRD</div>
+            <div class="box third">ONE THIRD</div>
+        </div>
+        
+        <div class="row">
+            <div class="box half">ONE HALF</div>
+            <div class="box half">ONE HALF</div>
+        </div>
+        
+        <div class="row">
+            <div class="box quarter">1/4</div>
+            <div class="box quarter">1/4</div>
+            <div class="box quarter">1/4</div>
+            <div class="box quarter">1/4</div>
+        </div>
+        
+        <div class="row">
+            <div class="box half">ONE HALF</div>
+            <div class="box quarter">1/4</div>
+            <div class="box quarter">1/4</div>
+        </div>
+        
+        <div class="row">
+            <div class="box sixth">1/6</div>
+            <div class="box two-thirds">TWO THIRDS</div>
+            <div class="box sixth">1/6</div>
+        </div>
+    </div>
+</body>
+</html>

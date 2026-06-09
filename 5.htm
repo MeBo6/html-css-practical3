@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>Practice 5 - Positioning</title>
+    <style>
+        /* მთავარი კონტეინერის სტილი [1] */
+        .main-wrapper {
+            width: 1050px;
+            height: 500px;
+            background-color: silver;
+            border: 2px solid black;
+            margin: 50px auto; /* ბრაუზერის ცენტრში განთავსება */
+            position: relative; /* აუცილებელია შიდა absolute ელემენტებისთვის */
+        }
+
+        /* საერთო სტილი ფოტოებისთვის */
+        .box {
+            position: absolute;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #555;
+        }
+
+        /* კუთხის ფოტოები (200x200) [1] */
+        .corner {
+            width: 200px;
+            height: 200px;
+            background-color: white;
+            z-index: 1; /* ქვედა შრე */
+        }
+
+        .top-left { top: 0; left: 0; }
+        .top-right { top: 0; right: 0; }
+        .bottom-left { bottom: 0; left: 0; }
+        .bottom-right { bottom: 0; right: 0; }
+
+        /* შიდა ფოტოები (150x150) [1] */
+        .inner {
+            width: 150px;
+            height: 150px;
+            background-color: #ddd;
+            z-index: 10; /* ზედა შრე - გადაფარვისთვის */
+            /* ცენტრში განთავსების ლოგიკა */
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <!-- კუთხის ელემენტები -->
+        <div class="box corner top-left">200x200</div>
+        <div class="box corner top-right">200x200</div>
+        <div class="box corner bottom-left">200x200</div>
+        <div class="box corner bottom-right">200x200</div>
+
+        <!-- შიდა ელემენტი მაღალი z-index-ით -->
+        <div class="box inner">150x150 (Z-index 10)</div>
+    </div>
+
+</body>
+</html>

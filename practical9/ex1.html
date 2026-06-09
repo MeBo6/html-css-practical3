@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>სავარჯიშო 1</title>
+    <style>
+        body {
+            background-color: #f4f4f4;
+            padding: 20px;
+            font-family: sans-serif;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            border: 3px solid #ccc;
+            padding: 10px;
+            background: white;
+        }
+
+        .header, .main, .sidebar, .twin, .footer {
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header {
+            background-color: #5dade2;
+            height: 70px;
+            margin-bottom: 10px;
+            justify-content: start;
+        }
+
+        .middle-section {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+            height: 200px;
+        }
+
+        .main {
+            background-color: #58d68d;
+            flex: 2;
+        }
+
+        .sidebar {
+            background-color: #af7ac5;
+            flex: 1;
+        }
+
+        .twin-boxes {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+            height: 120px;
+        }
+
+        .twin {
+            background-color: #f39c12;
+            flex: 1;
+        }
+
+        .footer {
+            background-color: #0073cc;
+            height: 70px;
+            justify-content: start;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">.header</div>
+        
+        <div class="middle-section">
+            <div class="main">.main-content</div>
+            <div class="sidebar">.sidebar</div>
+        </div>
+        
+        <div class="twin-boxes">
+            <div class="twin">.twin</div>
+            <div class="twin">.twin</div>
+        </div>
+        
+        <div class="footer">.footer</div>
+    </div>
+</body>
+</html>

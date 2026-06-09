@@ -1,0 +1,23 @@
+/* Element selector [2] */
+body { font-family: Arial, sans-serif; text-align: center; }
+
+/* ID selector [3] */
+#main-title { font-size: 40px; text-decoration: underline; }
+
+/* Class selector [3] */
+.section { padding: 15px; margin: 10px auto; width: 60%; }
+
+/* Grouped selector [3] */
+h2, h3 { color: #2c3e50; border-bottom: 1px solid #ccc; }
+
+/* Descendant selector [3] */
+.section p { color: #555; line-height: 1.6; font-weight: bold; }
+
+/* Pseudo-class :hover [3] */
+.section:hover { background-color: #eef; cursor: pointer; }
+
+/* Borders და Border-radius [4] */
+.border-box {
+    border: 2px solid blue;
+    border-radius: 15px;
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <!-- ავტომატური გადასვლა 2 წამიანი ინტერვალით [4] -->
+    <!-- <meta http-equiv="refresh" content="2;url=page2.html">  -->
+    <title>Practice 1 - Georgia</title>
+    <style>
+        /* გვერდის ზოგადი სტილი: მუქი ლურჯი ფონი, თეთრი ტექსტი, ცენტრირება და დაშორება [1] */
+        body {
+            background-color: darkblue; 
+            color: white;
+            text-align: center;
+            font-family: 'Segoe UI', Arial, sans-serif; /* შრიფტის შეცვლა [2] */
+            margin-top: 50px; 
+        }
+
+        /* ყვითელი ფონი, ჩარჩო და შიდა დაშორება (padding) [1] */
+        .container-yellow {
+            background-color: yellow;
+            color: black;
+            border: 3px solid black;
+            padding: 25px;
+            margin: 20px auto;
+            width: 80%;
+        }
+
+        /* პერსონალური მონაცემების ბლოკი [2] */
+        .profile-card {
+            background-color: #f0f0f0;
+            color: #333;
+            padding: 20px;
+            width: 50%;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+        .bold-text { font-weight: bold; } /* გამოკვეთილი პარამეტრები [2] */
+        .highlight-value { color: blue; font-size: 1.2em; } /* განსხვავებული მნიშვნელობები [2] */
+
+        footer {
+            font-size: 0.8em;
+            margin-top: 50px;
+        }
+
+        hr { width: 50%; margin: 20px auto; }
+    </style>
+</head>
+<body>
+
+    <!-- სავარჯიშო 1: სათაურის ტეგები h1-h6 [1] -->
+    <h1>Head 1 – GEORGIA</h1>
+    <h2>Head 2 – GEORGIA</h2>
+    <h3>Head 3 – GEORGIA</h3>
+    <h4>Head 4 – GEORGIA</h4>
+    <h5>Head 5 – GEORGIA</h5>
+    <h6>Head 6 – GEORGIA</h6>
+
+    <!-- სავარჯიშო 2: საქართველო [1] -->
+    <div class="container-yellow">
+        <h1>საქართველო</h1>
+        <p>ეს არის აბზაცი საქართველოს შესახებ. ტექსტი დაშორებულია ჩარჩოსგან padding-ის გამოყენებით.</p>
+    </div>
+
+    <!-- ქვესათაური და ჰორიზონტალური ხაზი [2] -->
+    <h2>HTML და CSS პრაქტიკა</h2>
+    <hr>
+
+    <!-- პირადი მონაცემები [2] -->
+    <div class="profile-card">
+        <p><span class="bold-text">სახელი:</span> <span class="highlight-value">გიორგი</span></p>
+        <p><span class="bold-text">გვარი:</span> <span class="highlight-value">ბერიძე</span></p>
+        <p><span class="bold-text">ასაკი:</span> 20</p>
+        <p><span class="bold-text">ჰობი:</span> პროგრამირება</p>
+    </div>
+
+    <!-- კომპიუტერის ნაწილები და სია [3] -->
+    <section>
+        <h1>კომპიუტერის ნაწილები</h1>
+        <h3>ძირითადი ნაწილები</h3>
+        <ul style="list-style: none; padding: 0;">
+            <li><strong>სისტემური ბლოკი:</strong> კომპიუტერის ძირითადი ნაწილი.</li>
+            <li><strong>მონიტორი:</strong> ინფორმაციის ვიზუალური გამოსახვისთვის.</li>
+            <li><strong>კლავიატურა:</strong> ტექსტური ინფორმაციის შესაყვანად.</li>
+        </ul>
+    </section>
+
+    <!-- ლინკები სხვა გვერდებზე გადასასვლელად [4] -->
+    <nav style="margin-top: 30px;">
+        <a href="page2.html" style="color: white; margin-right: 15px;">გვერდი 2</a>
+        <a href="page3.html" style="color: white;">გვერდი 3</a>
+    </nav>
+
+    <!-- გვერდის ბოლო: სახელი და გვარი [2] -->
+    <footer>თქვენი სახელი და გვარი</footer>
+
+</body>
+</html>
